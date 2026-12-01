@@ -158,7 +158,7 @@ export class OrdersService {
             status: PaymentStatus.PENDING,
             amount: pricing.total,
             // PIX QR code would be generated here via payment gateway
-            pixQrCode: input.paymentMethod === 'PIX' ? `pix://rotax1/${Date.now()}` : null,
+            pixQrCode: input.paymentMethod === 'PIX' ? `pix://arckhe-rotax1/${Date.now()}` : null,
           },
         },
         statusHistory: {
