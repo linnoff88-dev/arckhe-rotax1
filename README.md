@@ -4,7 +4,7 @@
 
 <div align="center">
 
-![Rotax1 Logo](doc/logo-Rotax1.png)
+![Rotax1 Logo](https://linnoff88-dev.github.io/arckhe-rotax1/)
 
 **Plataforma moderna de entregas sob demanda especializada em nichos verticais**
 
