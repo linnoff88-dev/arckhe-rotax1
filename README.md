@@ -1,10 +1,10 @@
-[![arckhe-rotax1 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rotax1/)
+[![arckhe-rotax1 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rotax1/guia/)
 
 # Rotax1 - Plataforma de Entregas Última Milha
 
 <div align="center">
 
-![Rotax1 Logo](https://linnoff88-dev.github.io/arckhe-rotax1/)
+![Rotax1 Logo](https://linnoff88-dev.github.io/arckhe-rotax1/guia/)
 
 **Plataforma moderna de entregas sob demanda especializada em nichos verticais**
 
