@@ -382,3 +382,11 @@ Projeto privado - Todos os direitos reservados.
 ## Contato
 
 Para mais informações sobre o projeto, entre em contato com a equipe de desenvolvimento.
+
+## Na mesma família (N9)
+
+Outros projetos do núcleo **N9** — Verticais de negócio / atendimento (atende-*, reserva-*):
+
+- [visagismo-b](https://linnoff88-dev.github.io/arckhe-visagismo-b/guia/)
+- [alerta-conserta-motor](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/)
+- [atende-leads](https://linnoff88-dev.github.io/arckhe-atende-leads/guia/)
